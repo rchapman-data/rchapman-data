@@ -33,7 +33,7 @@ AWS · APIs · Git · GitHub · Docker
 
 ### [UK Small Boats Analysis](https://github.com/rchapman-data/small-boats-arrivals-dashboard)
 
-Boats crossing the Channel now carry nearly five times as many people as in 2020. A Power BI report on six years of Home Office data: the long-term trend, seasonal peaks, and who is making the crossing.
+With small boat crossings rarely out of the headlines, I wanted to examine the data behind the public debate. An interactive Power BI report exploring six years of Home Office data, revealing long-term trends, seasonal patterns and the changing nature of Channel crossings.
 
 **Tools:** Power BI · Power Query · DAX (time intelligence) · Data modelling
 
