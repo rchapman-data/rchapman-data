@@ -51,7 +51,7 @@ With small boat crossings rarely out of the headlines, I wanted to examine the d
 <td width="70%">
 
 ### [Ukraine News Index](https://github.com/rchapman-data/Ukraine-News-Index)
-An end-to-end AWS data pipeline that ingests, cleans and indexes 120,000+ Ukrainian news articles, and updates itself every 6 hours from a live news feed. On top of it sits a search and Q&A engine: search by meaning in any language, or ask a question in plain English and get an answer grounded only in the real articles.
+My years living in Russia and several visits to Ukraine gave me a particular interest in how the war is reported. I wanted to explore how AI and data engineering could facilitate research into Ukrainian news coverage, overcoming language barriers and the limitations of conventional keyword searches. The result is an automatically updated index of 120,000+ Ukrainian news articles, allowing users to search by meaning in multiple languages and ask questions with answers grounded in the original sources.
 
 **Tools:** Python · AWS (S3, Lambda, EC2, EventBridge) · Docker · FAISS · RAG
 
@@ -71,7 +71,7 @@ An end-to-end AWS data pipeline that ingests, cleans and indexes 120,000+ Ukrain
 
 ### London Crime Analysis (In Progress)
 
-SQL analysis of crime in London. 
+As a London resident, I wanted to investigate whether common perceptions of crime in the capital are borne out by official statistics. An SQL-based analysis of 3.4 million recorded crimes, examining trends by offence type, geographical distribution and the relationship between crime and deprivation.
 
 **Tools:** SQL (SQL server) · Python · pandas & matplotlib
 
